@@ -1,30 +1,30 @@
 class Rustunnel < Formula
   desc "Self-hosted secure tunnel client — expose local services through a public server"
   homepage "https://github.com/joaoh82/rustunnel"
-  version "0.8.9"
+  version "0.8.10"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/joaoh82/rustunnel/releases/download/v0.8.9/rustunnel-v0.8.9-aarch64-apple-darwin.tar.gz"
-      sha256 "20e6e5f3a68dca3954893bcc1d7f124a3adb62ff226866351c27a4e46db8d404"
+      url "https://github.com/joaoh82/rustunnel/releases/download/v0.8.10/rustunnel-v0.8.10-aarch64-apple-darwin.tar.gz"
+      sha256 "efc0a8fe4d0a3192a80a9c1c40843352fa185ddfcf3a84ea8021eefc3f98753e"
     end
 
     on_intel do
-      url "https://github.com/joaoh82/rustunnel/releases/download/v0.8.9/rustunnel-v0.8.9-x86_64-apple-darwin.tar.gz"
-      sha256 "a72023ba545f1bb21be3e491186d27c72d7e26146a6cf1f96725d1ae676874c9"
+      url "https://github.com/joaoh82/rustunnel/releases/download/v0.8.10/rustunnel-v0.8.10-x86_64-apple-darwin.tar.gz"
+      sha256 "6d2afb3c0e522b4d330aeaf044ba044c3c508fe4b50d5a5b6a35ca766ebe47e6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/joaoh82/rustunnel/releases/download/v0.8.9/rustunnel-v0.8.9-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c6a73f3bf485eea0148fc8f480195efebf4c5252248d1dc1d26a96d413b36615"
+      url "https://github.com/joaoh82/rustunnel/releases/download/v0.8.10/rustunnel-v0.8.10-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "89fe76753a10adc6d335cfdb7c7303a20d14ca04999a5ba8c0916782194e1608"
     end
 
     on_intel do
-      url "https://github.com/joaoh82/rustunnel/releases/download/v0.8.9/rustunnel-v0.8.9-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7b16feffb253ddd4d231d4827e6b0fe3cda73d20bc210823547a3555fc287c3d"
+      url "https://github.com/joaoh82/rustunnel/releases/download/v0.8.10/rustunnel-v0.8.10-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "579b7d4933b608ab1d2e7471237e9f77a90db0b3874c777f49e702ed34473de6"
     end
   end
 
